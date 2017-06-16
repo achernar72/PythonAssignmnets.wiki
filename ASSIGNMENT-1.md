@@ -16,7 +16,7 @@
 ![](https://github.com/achernar72/PythonAssignmnets/blob/master/Assignment1/Document/pythoncode3.png)
 
 
-**### output for the Guessing numbers**
+**output for the Guessing numbers**
 ![](https://github.com/achernar72/PythonAssignmnets/blob/master/Assignment1/Document/python1.png)
 ![](https://github.com/achernar72/PythonAssignmnets/blob/master/Assignment1/Document/python2.png)
 ![](https://github.com/achernar72/PythonAssignmnets/blob/master/Assignment1/Document/python3.png)
