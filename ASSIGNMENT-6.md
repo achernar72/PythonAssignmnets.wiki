@@ -10,7 +10,12 @@ b) Logistic regression:Where it takes the values and display the desired output.
 
 # write a code for the tshirt problem\
 
-#code for the spectral and hierarchical techniques.![](https://github.com/achernar72/PythonAssignmnets/blob/master/Assignment6/Documentation/ass6hirearical.png)
+#code for the spectral and hierarchical techniques.
+# code for hierarchical techniques
+
+![](https://github.com/achernar72/PythonAssignmnets/blob/master/Assignment6/Documentation/ass6hirearical.png)
+![](https://github.com/achernar72/PythonAssignmnets/blob/master/Assignment6/Documentation/ass6hireraical.png)
+# code for spectral
 ![](https://github.com/achernar72/PythonAssignmnets/blob/master/Assignment6/Documentation/ass6spectraloutput.png)
 
  
